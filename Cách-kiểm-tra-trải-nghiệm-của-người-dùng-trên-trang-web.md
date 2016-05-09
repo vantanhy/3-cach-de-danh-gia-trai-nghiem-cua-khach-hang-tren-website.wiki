@@ -10,7 +10,7 @@ Vậy, tỷ lệ thoát diễn tả điều gì? Nó có thể cung cấp cho b�
 
 Có một số yếu tố ảnh hưởng  đến tỷ lệ thoát trên site, quan trọng nhất chính là nguồn traffic. Một số loại traffic không có xu hướng quan tâm đến nhiều trang trên site. Nguồn từ mạng xã hội là một ví dụ. Khách hàng rời website của bạn sau khi xem trang mà họ quan tâm để trở lại với trang mạng xã hội mà họ đang sử dụng.
 
-Nếu tỷ lệ thoát thấp có nghĩa người xem đích thực quan hoài đến website của bạn. Giảm tỷ lệ thoát là mục tiêu của bất kỳ chủ website nào trừ khi bạn muốn cuốn khách hàng để kiếm thu nhập từ quảng cáo.
+Nếu tỷ lệ thoát thấp có nghĩa người xem đích thực quan hoài đến website của bạn. Giảm tỷ lệ thoát là mục tiêu của bất kỳ chủ website nào trừ khi bạn muốn cuốn khách hàng để kiếm thu nhập từ quảng cáo. Xem thêm: Dịch vụ **[thiêt kế website](http://thietkewebshop.vn/)** chuyên nghiệp
 
 **Thời gian trên trang**
 
